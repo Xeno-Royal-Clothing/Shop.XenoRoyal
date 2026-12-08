@@ -1,0 +1,2 @@
+import {createClient} from "@/lib/supabase/server";
+export default async function Settings(){const s=await createClient();const {data}=await s.from("store_settings").select("*").single();return <main className="section wrap"><h1 className="serif">Store settings</h1><div className="panel"><p>Delivery settings are stored in Supabase and designed to be managed here.</p><pre style={{whiteSpace:"pre-wrap",color:"#bbb"}}>{JSON.stringify(data,null,2)}</pre><p className="muted">Edit the store_settings row in Supabase until the settings editor is implemented.</p></div></main>}

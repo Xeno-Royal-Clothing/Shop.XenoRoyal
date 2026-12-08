@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Cart(){return <main className="section wrap"><div className="eyebrow">YOUR SELECTION</div><h1 className="serif">Shopping cart</h1><div className="panel"><p className="muted">Your cart is stored locally in this starter build. Add the cart persistence module before production launch.</p><Link className="btn" href="/shop">Continue shopping</Link></div></main>}

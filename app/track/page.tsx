@@ -1,0 +1,3 @@
+"use client";
+import {useState} from "react";
+export default function Track(){const [code,setCode]=useState("");const [msg,setMsg]=useState("");return <main className="section wrap"><h1 className="serif">Track your order</h1><form className="form panel" onSubmit={e=>{e.preventDefault();setMsg("Order lookup will be enabled after the order API is configured. Please contact our WhatsApp support with your order number.");}}><div className="field"><label>Order number</label><input value={code} onChange={e=>setCode(e.target.value)} required placeholder="XR-XXXXXXXX"/></div><button className="btn">Track order</button><p className="muted">{msg}</p></form></main>}

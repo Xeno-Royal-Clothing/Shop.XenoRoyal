@@ -1,0 +1,2 @@
+import {createClient} from "@/lib/supabase/server";
+export default async function AdminOrders(){const s=await createClient();const {data}=await s.from("orders").select("id,order_number,status,total,created_at").order("created_at",{ascending:false}).limit(100);return <main className="section wrap"><h1 className="serif">Orders</h1><div className="panel">{data?.length?data.map(o=><div key={o.id} style={{padding:12,borderBottom:"1px solid #333"}}>{o.order_number} · {o.status} · ৳{o.total}</div>):<p className="muted">No orders yet.</p>}</div></main>}

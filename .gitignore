@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+build/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Deployment
+.vercel/
+
+# macOS files
+.DS_Store
+__MACOSX/
+
+# Debug logs
+npm-debug.log*
+
+# macOS archive files
+__MACOSX/
+.DS_Store
+
+# Build files
+.next/
+node_modules/
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+!.env.example.local
+
+# Next.js generated files
+.next/
+**/.next/
+node_modules/
+**/node_modules/
+
+# macOS files
+.DS_Store
+__MACOSX/
