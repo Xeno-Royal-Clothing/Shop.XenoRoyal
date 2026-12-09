@@ -1,0 +1,10 @@
+{
+  "name": "XENO ROYAL",
+  "short_name": "XENO ROYAL",
+  "description": "Premium everyday fashion from XENO ROYAL.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [{ "src": "/products/crest-cap.png", "sizes": "1024x1024", "type": "image/png" }]
+}
