@@ -5,15 +5,9 @@ import { cookies } from "next/headers";
 type CookieItem = {
   name: string;
   value: string;
-  options?: {
-    domain?: string;
-    path?: string;
-    expires?: Date;
-    httpOnly?: boolean;
-    secure?: boolean;
-    sameSite?: boolean | "lax" | "strict" | "none";
-    maxAge?: number;
-  };
+  options?: Parameters<
+    Awaited<ReturnType<typeof cookies>>["set"]
+  >[2];
 };
 
 export async function createClient() {
