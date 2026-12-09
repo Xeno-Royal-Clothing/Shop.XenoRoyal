@@ -17,13 +17,13 @@ export async function createClient() {
           cookiesToSet: {
             name: string;
             value: string;
-            options?: any;
+            options?: Parameters<typeof cookieStore.set>[2];
           }[]
         ) {
           try {
-            cookiesToSet.forEach(({ name, value, options }) =>
-              cookieStore.set(name, value, options)
-            );
+            cookiesToSet.forEach(({ name, value, options }) => {
+              cookieStore.set(name, value, options);
+            });
           } catch {
             // Server Components cannot write cookies.
           }
